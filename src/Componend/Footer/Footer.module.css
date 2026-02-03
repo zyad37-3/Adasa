@@ -1,0 +1,95 @@
+.write{
+    width: 40px;
+    height: 40px;
+    
+    background-image: linear-gradient(to left,#ff6900,#f54a00);
+    color: white;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bolder;
+    border-radius: 8px;
+    
+    
+}
+.www {
+    color: #a1a1a1;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+   border: 1px solid #2f2d2d;
+   padding: 15px;
+   border-radius: 10px;
+}
+.www:hover{
+    color:white ;
+    background-image: linear-gradient(to left,#ff6900,#f54a00);
+}
+.line::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    border-radius:10px 10px ;
+    background-image: linear-gradient(to left,#f0b100,#ff6900);
+    position: absolute;
+    top: 15px;
+    right: 10px;
+}
+
+.ulone {
+    list-style: none;
+    text-decoration: none;
+   
+}
+.aone {
+    text-decoration: none;
+    
+    display: block;
+    width: 100px;
+    color:#737373 ;
+   
+    transition:transform 0.5s ;
+}
+.ione {
+    transform: translate(140px);
+    transition:transform 0.5s ;
+}
+
+
+.aone:hover {
+    color: #ff6900;
+    transform: translate(-25px);
+}
+.aone:hover + .ione{
+    transform: translate(100px);
+}
+ .buttwo{
+    transition: transform 0.5s;
+    color: white !important;
+    margin: auto !important;
+      background-image: linear-gradient(to right,#ff6900,#f54a00) !important;
+      text-align: center;
+      
+}
+
+
+.buttwo:hover{
+    transform:translateY(-5px) ;
+
+}
+
+.search {
+    background-color: #0a0a0a;
+    color: #fff;
+    border-radius: 10px;
+    width: 100%;
+    padding-right: 30px !important;
+
+}
+
+.search:focus {
+    box-shadow: rgba(249, 115, 22, 0.1) 0px 0px 0px 3px;
+    border-color: rgb(249, 115, 22);
+    outline: none !important;
+}

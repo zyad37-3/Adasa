@@ -1,0 +1,103 @@
+.anima {
+    width: 170px !important;
+    position: relative;
+    padding-left: 0 !important;
+
+    border: 1px solid #f97316 !important;
+    color: #f97316;
+}
+
+.anima::after {
+    content: "";
+    width: 5px;
+    height: 5px;
+    background-color: #f97316;
+    border-radius: 50%;
+    position: absolute;
+    top: 45%;
+    right: 7px;
+    animation: blink-2 2s ease infinite;
+}
+.anima::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    background-color: #f97316;
+    border-radius: 50%;
+    position: absolute;
+    top: 45%;
+    right: 15px;
+    animation: blink-2 2.5s ease infinite;
+}
+@-webkit-keyframes blink-2 {
+    0% {
+        opacity: 1
+    }
+
+    50% {
+        opacity: .2
+    }
+
+    100% {
+        opacity: 1
+    }
+}
+
+@keyframes blink-2 {
+    0% {
+        opacity: 1
+    }
+
+    50% {
+        opacity: .2
+    }
+
+    100% {
+        opacity: 1
+    }
+}
+.hSpan {
+
+    background: linear-gradient(to right, #f97316 30%, #f0b100);
+    color: transparent;
+
+    background-clip: text;
+    background-clip: text;
+}
+.buttwo{
+    transition: transform 0.5s;
+    color: white !important;
+    text-align: center;
+   
+      background-image: linear-gradient(to right,#ff6900,#f54a00) !important;
+}
+.butt {
+    text-align: center;
+    color: white;
+    border: 1px solid #292525;
+    display: inline;
+   
+
+}
+.butt:hover {
+    color: #ff6900;
+    border: 1px solid #ff6900;
+}
+.buttwo:hover{
+    transform:translateY(-5px) ;
+}
+.color {
+    color: #ff6900;
+}
+.blok {
+    text-align: center;
+    border: 1px solid #292525;
+    width: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #161614;
+transition: transform 0.5s;
+}
+.blok:hover {
+    transform: scale(1.1);
+}
